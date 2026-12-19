@@ -1,17 +1,12 @@
-# first_app
+# Flutter learning
 
-A new Flutter project.
+A Flutter app I keep as a learning log while I work through Dart and the Flutter framework. Screens get added as I go, so the commit history is the point of the repo rather than the app.
 
-## Getting Started
+Not a package, not a library, and nothing here is meant to be depended on.
 
-This project is a starting point for a Flutter application.
+## Running it
 
-A few resources to get you started if this is your first Flutter project:
-
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+```bash
+flutter pub get
+flutter run
+```
